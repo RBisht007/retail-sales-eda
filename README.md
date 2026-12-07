@@ -1,6 +1,10 @@
+---
+*Reviewed and updated project documentation.*
 # Retail Sales & Profitability EDA (2014–2017)
 
-An end-to-end Exploratory Data Analysis (EDA) of four years of US Superstore retail transactions (9,993 cleaned records) to uncover revenue trends, category profitability, discount thresholds, and regional performance gaps.
+An end-to-end Exploratory Data Analysis (EDA) of four years of US Superstore retail transactions (9,993 cleaned records) to uncover revenue trends, category profitability, discount thresholds, and regional performance gaps.---
+
+---
 
 ---
 
